@@ -1,0 +1,3 @@
+- Create a new function in the Game component called `resetGame`. In this function, you should use `this.setState()` to set the cards state to reset. (You already have a function which returns this array - `setupGame`)
+
+- Add a button to the Game component with an onClick event which passes the `resetGame` function. Remember, when you pass a function to onClick, you don't want to invoke it yet; you just want to pass it!
