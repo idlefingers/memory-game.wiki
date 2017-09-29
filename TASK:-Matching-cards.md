@@ -1,5 +1,3 @@
-## TASK: Matching cards
-
 In our `checkIfCardsMatched` in the Game component, we have an array with potentially two items in, and we need to check if they were the same.
 
 - Add a new property to the card state in the setupGame function called `isMatched` with a default value of `false`.
